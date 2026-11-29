@@ -1,36 +1,57 @@
-
 <!DOCTYPE html>
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>Мой сайт</title>
+    <title>Мой Minecraft сайт</title>
     <style>
         body {
-            background-color: #121212;
+            /* Фоновый цвет и узор из клеточек, похожий на текстуру блоков */
+            background-color: #1a1a1a;
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 20px 20px;
             color: white;
-            font-family: Arial, sans-serif;
+            font-family: 'Courier New', monospace; /* Братский пиксельный шрифт */
             text-align: center;
             padding-top: 50px;
         }
+        .container {
+            background-color: rgba(0, 0, 0, 0.7);
+            border: 4px solid #3c3c3c;
+            display: inline-block;
+            padding: 30px;
+            border-radius: 4px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.8);
+        }
         h1 {
-            color: #4CAF50;
+            color: #55FF55; /* Классический зеленый цвет Minecraft */
+            text-shadow: 2px 2px #000000;
         }
         .btn {
             display: inline-block;
             margin-top: 20px;
             padding: 12px 24px;
-            background-color: #4CAF50;
+            background-color: #388E3C;
             color: white;
             text-decoration: none;
             font-weight: bold;
-            border-radius: 8px;
+            border: 2px solid #1B5E20;
+            box-shadow: inset 0 2px 0 rgba(255,255,255,0.3);
+        }
+        .btn:hover {
+            background-color: #4CAF50;
         }
     </style>
 </head>
 <body>
-    <h1>Привет! Это мой крутой сайт.</h1>
-    <p>Я сам написал код!</p>
-    <a href="https://minecraft.net" class="btn" target="_blank">Перейти в Minecraft</a>
+    <div class="container">
+        <h1>Моя Minecraft Галерея</h1>
+        <p>Добро пожаловать на мой сайт!</p>
+        <img src="my-photo.jpg" alt="Моя картинка" style="max-width: 100%; height: auto; border: 2px solid #3c3c3c; margin-top: 15px;">
+        <br>
+        <a href="https://minecraft.net" class="btn" target="_blank">Сайт Minecraft</a>
+    </div>
 </body>
-</html>
-<img src="my-photo.jpg" alt="Моя картинка" style="max-width: 80%; border-radius: 8px; margin-top: 20px;">
+</html><br>
+<a href="voice_mod.jar" download class="btn">Скачать мод</a>
